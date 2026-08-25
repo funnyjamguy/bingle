@@ -38,7 +38,7 @@ namespace myTiles {
 . . . . . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . . . . . 
-`, [myTiles.transparency8,myTiles.tile1,myTiles.tile2,myTiles.tile7], TileScale.Eight);
+`, [myTiles.transparency8,myTiles.tile1,myTiles.tile2], TileScale.Eight);
         }
         return null;
     })

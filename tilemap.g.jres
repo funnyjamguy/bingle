@@ -58,8 +58,7 @@
         "tileset": [
             "myTiles.transparency8",
             "myTiles.tile1",
-            "myTiles.tile2",
-            "myTiles.tile7"
+            "myTiles.tile2"
         ],
         "displayName": "level3"
     },
