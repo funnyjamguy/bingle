@@ -34,3 +34,4 @@ let mySprite2 = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     `, SpriteKind.Player)
+tiles.setCurrentTilemap(tileUtil.createSmallMap(tilemap`level3`))
