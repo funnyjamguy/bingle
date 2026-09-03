@@ -161,3 +161,4 @@ controller.moveSprite(mySprite, 100, 0)
 mySprite.ay = 800
 tiles.setCurrentTilemap(tileUtil.createSmallMap(tilemap`level3`))
 tiles.placeOnTile(mySprite, tiles.getTileLocation(4, 9))
+scene.setBackgroundColor(13)

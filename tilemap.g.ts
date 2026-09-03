@@ -17,7 +17,21 @@ namespace myTiles {
     //% fixedInstance jres blockIdentity=images._tile
     export const tile6 = image.ofBuffer(hex``);
     //% fixedInstance jres blockIdentity=images._tile
+    export const tile8 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
     export const tile7 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile9 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile10 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile11 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile12 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile13 = image.ofBuffer(hex``);
+    //% fixedInstance jres blockIdentity=images._tile
+    export const tile14 = image.ofBuffer(hex``);
 
     helpers._registerFactory("tilemap", function(name: string) {
         switch(helpers.stringTrim(name)) {
@@ -41,14 +55,14 @@ namespace myTiles {
 . . . . . . . . . . . . . . . . 
 `, [myTiles.transparency16], TileScale.Sixteen);
             case "level3":
-            case "level3":return tiles.createTilemap(hex`14000f00040104010101010101040101010401010404010401010104010101040101010104010401040101010104040104010404010404010104010101010401010104010101010101040404010101040101010404010101040101040401040101040401010401010104000000000000000101010000000000000401010100000000000000010101000000000000040104010000000000000000000000000000000001040404000000000001040101040102000002010101010400000000000403010301030100000401040104010204010102010401040104040000040401010101010101040401050103010501000001040101010404010401040101040101010400000401010401040404010401040504030403010000010104040401040101010401010104040104000004010104`, img`
+            case "level3":return tiles.createTilemap(hex`14000f000a0a0a0a0a0a080a0a0a080a0b06090c0606060606060606060608060606080606060d0b060606060d0a0a0a0a0a0a0a0a0a0b060606090a0a0a0a0a0807070707070707070707070707070707070707080101010401010404010401010404010104010708040000000000000000000000000000000004070801000000000000000000000000000000000407080100000000000000000000000000000000010708040000000000010401010401020000020101070804000000000004030703070301000004070707080102040101020107070707070400000407060608070707070707070507030705010000010706060806060606060607070707070704000004070606090a0a0a0a0c06070507030703010000010706060606060606080607070707070704000004070606`, img`
 . . . . . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . . . . . 
 . . . . . . . . . . . . . . . . . . . . 
 . 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 . 
-. 2 . . . . . . . 2 . 2 . . . . . . 2 . 
-. 2 . . . . . . . 2 2 2 . . . . . . 2 . 
+. 2 . . . . . . . . . . . . . . . . 2 . 
+. 2 . . . . . . . . . . . . . . . . 2 . 
 . 2 . . . . . . . . . . . . . . . . 2 . 
 . 2 . . . . . 2 2 2 2 2 2 2 . . 2 2 2 . 
 . 2 . . . . . 2 . . . . . 2 . . 2 . . . 
@@ -57,7 +71,7 @@ namespace myTiles {
 . . . . . . . . . . . . . 2 . . 2 . . . 
 . . . . . . . . . . . . . 2 . . 2 . . . 
 . . . . . . . . . . . . . 2 . . 2 . . . 
-`, [myTiles.transparency8,myTiles.tile1,myTiles.tile2,myTiles.tile3,myTiles.tile4,myTiles.tile6], TileScale.Eight);
+`, [myTiles.transparency8,myTiles.tile1,myTiles.tile2,myTiles.tile3,myTiles.tile4,myTiles.tile6,myTiles.tile7,myTiles.tile8,myTiles.tile9,myTiles.tile10,myTiles.tile11,myTiles.tile12,myTiles.tile13,myTiles.tile14], TileScale.Eight);
         }
         return null;
     })
@@ -78,8 +92,22 @@ namespace myTiles {
             case "tile5":return tile5;
             case "myTile4":
             case "tile6":return tile6;
+            case "myTile6":
+            case "tile8":return tile8;
             case "myTile5":
             case "tile7":return tile7;
+            case "myTile7":
+            case "tile9":return tile9;
+            case "myTile8":
+            case "tile10":return tile10;
+            case "myTile9":
+            case "tile11":return tile11;
+            case "myTile10":
+            case "tile12":return tile12;
+            case "myTile11":
+            case "tile13":return tile13;
+            case "myTile12":
+            case "tile14":return tile14;
         }
         return null;
     })

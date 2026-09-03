@@ -45,11 +45,53 @@
         "tilemapTile": true,
         "displayName": "myTile4"
     },
+    "tile8": {
+        "data": "hwQIAAgAAAD/////zP///Pz////8/////P////z////M///8zMzM/A==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile6"
+    },
     "tile7": {
-        "data": "hwQIAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "data": "hwQIAAgAAAD//////////////////////////////////////////w==",
         "mimeType": "image/x-mkcd-f4",
         "tilemapTile": true,
         "displayName": "myTile5"
+    },
+    "tile9": {
+        "data": "hwQIAAgAAAD//P/8//z////////////8//z////8//z//P/8zMzMzA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile7"
+    },
+    "tile10": {
+        "data": "hwQIAAgAAAD///wP/8///////////P//z///z8////z8z/z/zPz//w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile8"
+    },
+    "tile11": {
+        "data": "hwQIAAgAAAD8/////P///8zM/8z8/////P////z////M/PzP/P///w==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile9"
+    },
+    "tile12": {
+        "data": "hwQIAAgAAADP/////8z///z//P/P///8z///z////////P/PzMzMDA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile10"
+    },
+    "tile13": {
+        "data": "hwQIAAgAAAD8///P/P/8//zM///M///8/P/P//z/z//M//z/wMzMzA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile11"
+    },
+    "tile14": {
+        "data": "hwQIAAgAAADA/////P////z/z//8////zP///PzM//z8//zP/P//zw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile12"
     },
     "level1": {
         "id": "level1",
@@ -63,14 +105,22 @@
     "level3": {
         "id": "level3",
         "mimeType": "application/mkcd-tilemap",
-        "data": "MDgxNDAwMGYwMDA0MDEwNDAxMDEwMTAxMDEwMTA0MDEwMTAxMDQwMTAxMDQwNDAxMDQwMTAxMDEwNDAxMDEwMTA0MDEwMTAxMDEwNDAxMDQwMTA0MDEwMTAxMDEwNDA0MDEwNDAxMDQwNDAxMDQwNDAxMDEwNDAxMDEwMTAxMDQwMTAxMDEwNDAxMDEwMTAxMDEwMTA0MDQwNDAxMDEwMTA0MDEwMTAxMDQwNDAxMDEwMTA0MDEwMTA0MDQwMTA0MDEwMTA0MDQwMTAxMDQwMTAxMDEwNDAwMDAwMDAwMDAwMDAwMDEwMTAxMDAwMDAwMDAwMDAwMDQwMTAxMDEwMDAwMDAwMDAwMDAwMDAxMDEwMTAwMDAwMDAwMDAwMDA0MDEwNDAxMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMTA0MDQwNDAwMDAwMDAwMDAwMTA0MDEwMTA0MDEwMjAwMDAwMjAxMDEwMTAxMDQwMDAwMDAwMDAwMDQwMzAxMDMwMTAzMDEwMDAwMDQwMTA0MDEwNDAxMDIwNDAxMDEwMjAxMDQwMTA0MDEwNDA0MDAwMDA0MDQwMTAxMDEwMTAxMDEwMTA0MDQwMTA1MDEwMzAxMDUwMTAwMDAwMTA0MDEwMTAxMDQwNDAxMDQwMTA0MDEwMTA0MDEwMTAxMDQwMDAwMDQwMTAxMDQwMTA0MDQwNDAxMDQwMTA0MDUwNDAzMDQwMzAxMDAwMDAxMDEwNDA0MDQwMTA0MDEwMTAxMDQwMTAxMDEwNDA0MDEwNDAwMDAwNDAxMDEwNDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMjAyMjIyMjIyMjIyMjIyMjIyMDIyMDAwMDAwMDIwMjAwMDAwMDAwMjIwMDAwMDAwMjAyMjAwMDAwMDAyMjAwMDAwMDAwMDAwMDAwMDAwMDIyMDAwMDAyMDIyMjIyMjAwMjIwMjIwMDAwMDIwMDAwMDIwMDAwMjAwMjAyMjIyMjIwMDAwMjAwMDAyMDAwMDAwMDAwMDAwMDAyMDAwMDIwMDAwMDAwMDAwMDAwMDIwMDAwMjAwMDAwMDAwMDAwMDAwMjAwMDAyMDAwMDAwMDAwMDAwMDAyMDAwMDIwMA==",
+        "data": "MDgxNDAwMGYwMDBhMGEwYTBhMGEwYTA4MGEwYTBhMDgwYTBiMDYwOTBjMDYwNjA2MDYwNjA2MDYwNjA2MDYwODA2MDYwNjA4MDYwNjA2MGQwYjA2MDYwNjA2MGQwYTBhMGEwYTBhMGEwYTBhMGEwYjA2MDYwNjA5MGEwYTBhMGEwYTA4MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwODAxMDEwMTA0MDEwMTA0MDQwMTA0MDEwMTA0MDQwMTAxMDQwMTA3MDgwNDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDQwNzA4MDEwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDA0MDcwODAxMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMTA3MDgwNDAwMDAwMDAwMDAwMTA0MDEwMTA0MDEwMjAwMDAwMjAxMDEwNzA4MDQwMDAwMDAwMDAwMDQwMzA3MDMwNzAzMDEwMDAwMDQwNzA3MDcwODAxMDIwNDAxMDEwMjAxMDcwNzA3MDcwNzA0MDAwMDA0MDcwNjA2MDgwNzA3MDcwNzA3MDcwNzA1MDcwMzA3MDUwMTAwMDAwMTA3MDYwNjA4MDYwNjA2MDYwNjA2MDcwNzA3MDcwNzA3MDQwMDAwMDQwNzA2MDYwOTBhMGEwYTBhMGMwNjA3MDUwNzAzMDcwMzAxMDAwMDAxMDcwNjA2MDYwNjA2MDYwNjA4MDYwNzA3MDcwNzA3MDcwNDAwMDAwNDA3MDYwNjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMjAyMjIyMjIyMjIyMjIyMjIyMDIyMDAwMDAwMDAwMDAwMDAwMDAwMjIwMDAwMDAwMDAwMDAwMDAwMDAyMjAwMDAwMDAwMDAwMDAwMDAwMDIyMDAwMDAyMDIyMjIyMjAwMjIwMjIwMDAwMDIwMDAwMDIwMDAwMjAwMjAyMjIyMjIwMDAwMjAwMDAyMDAwMDAwMDAwMDAwMDAyMDAwMDIwMDAwMDAwMDAwMDAwMDIwMDAwMjAwMDAwMDAwMDAwMDAwMjAwMDAyMDAwMDAwMDAwMDAwMDAyMDAwMDIwMA==",
         "tileset": [
             "myTiles.transparency8",
             "myTiles.tile1",
             "myTiles.tile2",
             "myTiles.tile3",
             "myTiles.tile4",
-            "myTiles.tile6"
+            "myTiles.tile6",
+            "myTiles.tile7",
+            "myTiles.tile8",
+            "myTiles.tile9",
+            "myTiles.tile10",
+            "myTiles.tile11",
+            "myTiles.tile12",
+            "myTiles.tile13",
+            "myTiles.tile14"
         ],
         "displayName": "level3"
     },
